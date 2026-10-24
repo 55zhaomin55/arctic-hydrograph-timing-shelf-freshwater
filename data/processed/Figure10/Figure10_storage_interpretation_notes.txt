@@ -1,0 +1,5 @@
+September FWV difference = April FWV difference + difference in April-September net FWV change.
+April contribution to absolute September contrast: 94.51%.
+Seasonal-change contribution to absolute September contrast: 5.49%.
+FWV change is net storage change, not river-origin freshwater retention or export.
+This decomposition is arithmetic, not proof of a physical causal mechanism.

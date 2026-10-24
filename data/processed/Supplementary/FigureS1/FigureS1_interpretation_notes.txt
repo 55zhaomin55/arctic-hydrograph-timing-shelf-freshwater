@@ -1,0 +1,8 @@
+All results recomputed from original monthly TOPAZ4 files.
+450 km is a prespecified reference radius, not an optimized fit.
+Panels (c,d): correlation with the 450-km reference time series.
+r at 450 km is exactly 1 by construction.
+Nested domains share pixels, so high similarity is expected.
+Annual FWV comparisons use all 14 years; ESA SSS comparisons use valid paired years.
+ESA CCI footprint is native QC and must not be equated with TOPAZ pixels.
+The plots evaluate radius sensitivity, not mechanistic attribution.

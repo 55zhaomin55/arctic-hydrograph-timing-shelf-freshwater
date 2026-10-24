@@ -1,0 +1,7 @@
+System: Kolyma-East Siberian
+May-Aug Q 2019: 69.969053 km3
+May-Aug Q 2022: 70.595194 km3
+Q relative difference (mean denominator): 0.8909 %
+Monthly distribution TVD: 0.141336
+May-Aug centroid 2019/2022: 2.399163 / 2.417252 month index
+Data: original ArcticGRO daily and monthly river MAT.

@@ -1,0 +1,9 @@
+Q-pair criteria: <=5.0% relative Q difference; year separation <=10; ESA September QC fixed 450 km
+Pair counts are not numbers of independent years; pairs can overlap in years.
+Horizontal black lines in (a,b): pair medians.
+Hollow markers in (a,b): Kolyma 2019-2022.
+Panel (c): unique 2010-2023 complete ArcticGRO years, mean and IQR.
+Mackenzie-Beaufort: 14 unique years, 12 pairs; med TVD 0.04313; med timing 0.04715 months
+Kolyma-East Siberian: 14 unique years, 9 pairs; med TVD 0.11527; med timing 0.06047 months
+Lena-Laptev: 14 unique years, 18 pairs; med TVD 0.11569; med timing 0.16267 months
+Ob-Yenisei-Kara: 14 unique years, 21 pairs; med TVD 0.08412; med timing 0.09449 months

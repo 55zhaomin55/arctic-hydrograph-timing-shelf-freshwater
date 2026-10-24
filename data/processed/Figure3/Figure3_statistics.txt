@@ -1,0 +1,9 @@
+Kolyma years: 2019, 2022
+May-Aug river Q: 69.96905 and 70.59519 km3
+Relative Q difference (mean denominator): 0.8909 %
+ESA SSS pairwise common pixels: 171
+Mean SSS delta 2022-2019: 3.80011 PSU
+Total input-matched pairs: 60 (dependent pairs)
+Median |SSS difference|: 1.67094 PSU
+Panel (c): n is number of matched year pairs, not number of independent years.
+Panel (c): horizontal dark bars indicate group medians.

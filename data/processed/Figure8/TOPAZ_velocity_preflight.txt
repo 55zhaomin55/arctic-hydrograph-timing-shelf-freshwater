@@ -1,0 +1,29 @@
+Source: /Users/zhaomin/Documents/arcticle/river shapes/TOPAZ4/2010/NERSC-MODEL-TOPAZ4B-ARC-RAN_mm-12km_20100415_20250428.fv2.0.nc
+
+so size=[609  881   40    1]
+ Dimension x length=609
+ Dimension y length=881
+ Dimension depth length=40
+ Dimension time length=1
+ Attribute long_name: Salinity
+ Attribute standard_name: sea_water_salinity
+ Attribute units: 1e-3
+
+vxo size=[609  881   40    1]
+ Dimension x length=609
+ Dimension y length=881
+ Dimension depth length=40
+ Dimension time length=1
+ Attribute standard_name: sea_water_x_velocity
+ Attribute units: m s-1
+
+vyo size=[609  881   40    1]
+ Dimension x length=609
+ Dimension y length=881
+ Dimension depth length=40
+ Dimension time length=1
+ Attribute standard_name: sea_water_y_velocity
+ Attribute units: m s-1
+
+WARNING: Even matching dimensions DO NOT prove collocation.
+Inspect product grid staggering/velocity directions before flux.
