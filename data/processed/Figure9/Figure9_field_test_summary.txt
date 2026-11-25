@@ -1,0 +1,5 @@
+Synchronized whole-field permutation test (5000 permutations):
+Mackenzie-Beaufort: area-weighted mean detrended r=-0.015; two-sided p=0.9356.
+Kolyma-East Siberian: area-weighted mean detrended r=+0.071; two-sided p=0.6489.
+Lena-Laptev: area-weighted mean detrended r=+0.209; two-sided p=0.0810.
+Ob-Yenisei-Kara: area-weighted mean detrended r=+0.312; two-sided p=0.0042.

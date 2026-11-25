@@ -1,8 +1,5 @@
-# Processed data
+# Processed figure inputs
 
-These files were copied from existing successful MATLAB figure runs. CSV files
-contain reusable numerical results and QC records; MAT/FIG files preserve
-derived MATLAB variables or graphical state for raw-data-free reproduction.
+These are the derived products of the current MATLAB manuscript scripts. The CSV and MAT files contain numerical results and quality-control records. The editable FIG files contain plot data and layout for export in MATLAB. Supplementary Figure S3 can be recalculated directly from the Figure 6 annual CSV.
 
-Regenerate them with `run_preprocessing` after configuring the external raw
-data root. Do not place original source datasets in this directory.
+Run `run_all` from the repository root. To rebuild the inputs from original products, use `run_preprocessing` and review the results under `outputs/processed/`.

@@ -1,0 +1,20 @@
+River source: unified daily discharge.mat (Phase-2 audited source).
+Daily Q policy: finite nonnegative values retained; A/P/blank flags are not exclusion filters.
+Monthly Q = sum(daily Q)*86400/1e9 km3; no interpolation or coverage rescaling.
+May-Aug annual Q requires 100% daily coverage in each of the four months.
+TOPAZ primary April FWV: fixed-Z linear bottom extrapolation.
+TOPAZ mask: common cells valid in all 84 months under both linear and constant bottom closures.
+TOPAZ reference salinity 34.80; integration cap 50.0 m; bathymetry 5.0-200.0 m; radius 450 km.
+LOYO ridge lambda = 2.00; standardization and coefficients estimated within each training fold.
+All models within each system use the same complete-case annual sample.
+Mackenzie-Beaufort: N=12; centroid gain before April=+0.064336; given April=+0.013668; CV R2 Q+wind=0.319169; Q+wind+centroid=0.383505; Q+wind+April=0.472918; joint=0.486586.
+Kolyma-East Siberian: N=13; centroid gain before April=+0.393073; given April=-0.104300; CV R2 Q+wind=-0.215614; Q+wind+centroid=0.177460; Q+wind+April=-0.292754; joint=-0.397054.
+Lena-Laptev: N=14; centroid gain before April=+0.203781; given April=-0.047580; CV R2 Q+wind=-0.043501; Q+wind+centroid=0.160280; Q+wind+April=0.110050; joint=0.062469.
+Ob-Yenisei-Kara: N=14; centroid gain before April=-0.049813; given April=-0.024819; CV R2 Q+wind=0.184007; Q+wind+centroid=0.134194; Q+wind+April=0.409111; joint=0.384292.
+Phase-3 trend-preserving conditional randomization (5,000 permutations):
+Mackenzie-Beaufort: one-sided p=0.16877; Holm p=0.33753; residual lag-1 r=0.034.
+Kolyma-East Siberian: one-sided p=0.01180; Holm p=0.04719; residual lag-1 r=0.494.
+Lena-Laptev: one-sided p=0.06899; Holm p=0.20696; residual lag-1 r=-0.145.
+Ob-Yenisei-Kara: one-sided p=0.40012; Holm p=0.40012; residual lag-1 r=0.037.
+Permutation inference requires exchangeability of residualized centroid values; Kolyma residual lag-1 dependence warrants caution.
+Incremental predictive gains are statistical prediction comparisons, not causal or mechanistic effects.

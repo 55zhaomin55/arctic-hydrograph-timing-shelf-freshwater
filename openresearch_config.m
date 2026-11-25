@@ -1,12 +1,13 @@
 function cfg = openresearch_config()
 %OPENRESEARCH_CONFIG Resolve portable input and output paths for this package.
 % Set OPENRESEARCH_DATA_ROOT to keep large data outside the Git checkout.
-% Set OPENRESEARCH_OUTPUT_ROOT to redirect generated figures and tables.
+% Set OPENRESEARCH_OUTPUT_ROOT to redirect reproduced figures.
+% Set OPENRESEARCH_PROCESSED_OUTPUT_ROOT to redirect preprocessing products.
 
 repoRoot = fileparts(mfilename('fullpath'));
 dataRoot = getenv('OPENRESEARCH_DATA_ROOT');
 if isempty(dataRoot)
-    dataRoot = fullfile(repoRoot,'data');
+    dataRoot = fullfile(repoRoot,'data','raw');
 end
 outputRoot = getenv('OPENRESEARCH_OUTPUT_ROOT');
 if isempty(outputRoot)
@@ -17,6 +18,12 @@ cfg.repoRoot = repoRoot;
 cfg.dataRoot = dataRoot;
 cfg.outputRoot = outputRoot;
 cfg.processedRoot = fullfile(repoRoot,'data','processed');
+cfg.processedOutputRoot = getenv('OPENRESEARCH_PROCESSED_OUTPUT_ROOT');
+if isempty(cfg.processedOutputRoot)
+    cfg.processedOutputRoot = fullfile(outputRoot,'processed');
+end
+cfg.phase3Dir = fullfile(repoRoot,'data','reference','phase3_robustness');
+cfg.dailyDischargeMat = fullfile(dataRoot,'ArcticGRO','discharge.mat');
 cfg.topazDir = fullfile(dataRoot,'TOPAZ4');
 cfg.esaDir = fullfile(dataRoot,'ESA_CCI');
 cfg.riverMat = fullfile(dataRoot,'ArcticGRO', ...
