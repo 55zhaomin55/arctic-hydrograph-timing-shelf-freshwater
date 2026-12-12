@@ -22,12 +22,9 @@ cfg.processedOutputRoot = getenv('OPENRESEARCH_PROCESSED_OUTPUT_ROOT');
 if isempty(cfg.processedOutputRoot)
     cfg.processedOutputRoot = fullfile(outputRoot,'processed');
 end
-cfg.phase3Dir = fullfile(repoRoot,'data','reference','phase3_robustness');
 cfg.dailyDischargeMat = fullfile(dataRoot,'ArcticGRO','discharge.mat');
 cfg.topazDir = fullfile(dataRoot,'TOPAZ4');
 cfg.esaDir = fullfile(dataRoot,'ESA_CCI');
-cfg.riverMat = fullfile(dataRoot,'ArcticGRO', ...
-    'ArcticGRO_six_rivers_1972_2024_corrected.mat');
 cfg.windFile = fullfile(dataRoot,'wind', ...
     'data_stream-moda_stepType-avgua.nc');
 cfg.basinRoot = fullfile(dataRoot,'basins');

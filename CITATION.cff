@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the archived release."
+title: "Beyond Seasonal Discharge Magnitude: Hydrograph Timing and Antecedent Shelf Freshwater in Arctic River–Shelf Systems"
+type: software
+version: "2.0.0"
+authors:
+  - family-names: Zhao
+    given-names: Min
+  - family-names: Bai
+    given-names: Diandian
+  - family-names: Qin
+    given-names: Huapeng
+license: MIT
+repository-code: "https://github.com/55zhaomin55/arctic-hydrograph-timing-shelf-freshwater"

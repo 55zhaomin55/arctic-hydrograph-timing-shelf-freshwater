@@ -1,6 +1,0 @@
-September FWV difference = April FWV difference + difference in April–September net FWV change.
-For the selected 2019/2022 pair, 95.38% of the September contrast was already present as an April storage contrast.
-The two years had April–September net FWV gains of 91.601 and 85.742 km3, respectively.
-The difference between these seasonal net gains was -5.859 km3 (4.62% of the September contrast).
-FWV change is net regional storage change, not river-origin freshwater retention or export.
-This is an exact arithmetic decomposition for one selected year pair, not causal attribution.

@@ -4,7 +4,6 @@ cfg = openresearch_config();
 items = {
     'TOPAZ4 directory', cfg.topazDir, true
     'ESA CCI directory', cfg.esaDir, true
-    'ArcticGRO corrected MAT file', cfg.riverMat, false
     'ArcticGRO daily discharge MAT', cfg.dailyDischargeMat, false
     'ERA5 wind file', cfg.windFile, false
     'basin directory', cfg.basinRoot, true
@@ -45,7 +44,7 @@ hasMapping = exist('shaperead','file')==2 && license('test','map_toolbox');
 hasStatistics = exist('tinv','file')==2 && license('test','statistics_toolbox');
 fprintf('\n[%s] M_Map (required by map figures)\n',mark(hasMMap));
 fprintf('[%s] Mapping Toolbox shaperead\n',mark(hasMapping));
-fprintf('[%s] Statistics and Machine Learning Toolbox (Figure 6)\n',mark(hasStatistics));
+fprintf('[%s] Statistics and Machine Learning Toolbox\n',mark(hasStatistics));
 ok = ~any(missing) && hasMMap && hasMapping && hasStatistics;
 if ~ok
     fprintf('\nSome inputs or software dependencies are missing. See DATA.md for the required layout.\n');

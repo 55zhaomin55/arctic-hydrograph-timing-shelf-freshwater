@@ -1,8 +1,0 @@
-All numerical calculations are retained from the supplied source script.
-450 km is the prespecified reference radius, not an optimized fit.
-Panels (c,d) show interannual time-series correlations with the 450-km reference series.
-Correlations at 450 km equal 1 by construction.
-Nested domains share grid cells, so the radius comparisons are not independent.
-Annual FWV comparisons use all 14 years; ESA SSS comparisons use valid paired years.
-ESA CCI and TOPAZ4B retain their respective valid-data masks.
-The figure evaluates sensitivity to domain radius, not mechanistic attribution.

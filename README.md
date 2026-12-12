@@ -1,29 +1,28 @@
-# State-dependent Arctic river–shelf coupling: the roles of hydrograph timing and freshwater memory
+# Beyond Seasonal Discharge Magnitude: Hydrograph Timing and Antecedent Shelf Freshwater in Arctic River–Shelf Systems
 
-MATLAB code and derived data accompanying the manuscript by Min Zhao, Diandian Bai, and Huapeng Qin. The package covers main-text Figures 1–10 and Supplementary Figures S1–S4.
+MATLAB code and derived data accompanying the manuscript by Min Zhao, Diandian Bai, and Huapeng Qin. This package covers main-text Figures 1–11 and Supplementary Figures S1–S2.
 
-## Reproduce the figures from the included data
+## Render the manuscript figures
 
-Clone or download this repository, open its root folder in MATLAB, and run:
+Open the repository root in MATLAB and run
 
 ```matlab
 run_all
 ```
 
-MATLAB reads the bundled files in `data/processed/` and writes 600 dpi PNG and PDF exports under `outputs/`. This workflow needs only MATLAB and the files in this repository. It was verified in MATLAB R2025b.
+The scripts load the bundled editable MATLAB figures and export 600 dpi PNG and PDF files under `outputs/`. This workflow uses MATLAB and the contents of this repository. The full workflow was verified in MATLAB R2025b.
 
-For 13 figures, the scripts load the plot data and layout from editable MATLAB `.fig` files and render new exports. Supplementary Figure S3 reruns its ridge-parameter and delete-one-year analyses directly from the included Figure 6 annual CSV. The numerical CSV/MAT files can also be used independently to inspect model scores, freshwater and salinity results, and quality-control records.
+## Recompute the figures from source data
 
-## Recompute the derived data from original products
-
-The analysis scripts in `preprocessing/` are available for readers who want to start from the original data products. See [data sources and setup](DATA.md) for the input layout and software. Generated files go to `outputs/processed/`.
+See [DATA.md](DATA.md) for the source products, prepared input files, and software setup. With these inputs configured, run `run_preprocessing` to recompute the analyses and generate figures and selected numerical tables under `outputs/processed/`.
 
 | Path | Contents |
 | --- | --- |
-| `figures/` | Figure entry points that use only bundled derived inputs |
-| `data/processed/` | Derived CSV/MAT tables, editable plot data, and processing notes |
-| `data/reference/` | Archived statistical diagnostics used by the Figure 6 and 9 preprocessing scripts |
-| `preprocessing/` | Original-data processing and analysis scripts |
-| `openresearch_config.m` | Input and output path configuration |
+| `figures/` | Entry points for rendering the bundled figures |
+| `preprocessing/` | Source-data computations and plotting scripts |
+| `data/processed/` | Editable figure files and selected derived tables for the revised manuscript |
+| `data/reference/integrated-timing-state/` | Previous-version CSV inputs for the standalone integrated analysis |
 
-The MATLAB code is released under the [MIT License](LICENSE). Source data retain their providers' attribution and usage terms.
+Run `Integrated_Timing_AntecedentState_Analysis` from the repository root to repeat the standalone timing and antecedent-state diagnostic with its archived inputs. See [the data guide](DATA.md#standalone-integrated-analysis) for provenance.
+
+The MATLAB code is released under the [MIT License](LICENSE). Third-party data remain subject to the respective providers’ terms.

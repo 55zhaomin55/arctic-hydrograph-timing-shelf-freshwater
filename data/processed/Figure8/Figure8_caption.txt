@@ -1,1 +1,0 @@
-Figure 8. Temporal persistence of shelf freshwater storage across the four Arctic river–shelf systems. Lines show correlations between April FWV and monthly FWV from May to September after removing linear temporal trends from both annual series. Asterisks indicate Benjamini–Hochberg false discovery rate (FDR)-adjusted significance (q < 0.05) across the 20 system-by-month tests.
